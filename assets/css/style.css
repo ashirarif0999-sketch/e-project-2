@@ -1,0 +1,149 @@
+/* Custom Styles for Jenny's Store */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.product-image {
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.btn-primary {
+    background-color: #e83e8c;
+    border-color: #e83e8c;
+}
+
+.btn-primary:hover {
+    background-color: #d63384;
+    border-color: #d63384;
+}
+
+.btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+    border-color: #218838;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+    border-color: #c82333;
+}
+
+.form-control:focus {
+    border-color: #e83e8c;
+    box-shadow: 0 0 0 0.2rem rgba(232, 62, 140, 0.25);
+}
+
+.price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #e83e8c;
+}
+
+.stock-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+}
+
+.out-of-stock {
+    background-color: #dc3545;
+    color: white;
+}
+
+.in-stock {
+    background-color: #28a745;
+    color: white;
+}
+
+.cart-item {
+    border-bottom: 1px solid #dee2e6;
+    padding: 15px 0;
+}
+
+.cart-total {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #e83e8c;
+}
+
+.admin-sidebar {
+    background-color: #343a40;
+    min-height: calc(100vh - 56px);
+    color: white;
+}
+
+.admin-sidebar .nav-link {
+    color: rgba(255,255,255,.75);
+}
+
+.admin-sidebar .nav-link:hover {
+    color: white;
+    background-color: rgba(255,255,255,.1);
+}
+
+.admin-sidebar .nav-link.active {
+    color: white;
+    background-color: #e83e8c;
+}
+
+.table-responsive {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.alert {
+    border-radius: 8px;
+}
+
+/* Loading spinner */
+.spinner-border {
+    color: #e83e8c;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #e83e8c;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #d63384;
+}
